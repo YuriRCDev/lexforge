@@ -1,0 +1,47 @@
+# ── Build directories ─────────────────────────────────────────────────────────
+build/
+out/
+.cache/
+
+# ── CMake generated files ─────────────────────────────────────────────────────
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# ── Compiled binaries ─────────────────────────────────────────────────────────
+lexforge
+lexforge.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# ── IDE and editor files ──────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.user
+*.pro.user
+*.qbs.user
+CMakeLists.txt.user
+.qt/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+._*
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+
+# ── Generated wordlists (never commit large output files) ─────────────────────
+*.txt
+*.lst
+*.gz
+!README.md
